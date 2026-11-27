@@ -44,8 +44,8 @@ library
                     ,   binary-parsers
                     ,   bytestring
                     ,   text
-                    ,   cryptonite
-                    ,   memory
+                    ,   crypton
+                    ,   ram
                     ,   time
                     ,   scientific
                     ,   bytestring-lexing
